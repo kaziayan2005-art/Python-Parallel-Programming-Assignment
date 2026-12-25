@@ -1,0 +1,17 @@
+order_id,customer,tier,region,item,quantity,unit_price
+ORD-1001,Ayesha Khan,vip,PK,Wireless Keyboard,2,45.00
+ORD-1002,Marcus Chen,gold,US,27-inch Monitor,1,320.00
+ORD-1003,Sofia Lindholm,standard,EU,USB-C Dock,1,79.50
+ORD-1004,Kenji Sato,silver,APAC,Noise-Canceling Headset,3,115.00
+ORD-1005,Bilal Ahmed,gold,PK,Ergonomic Mouse,4,28.00
+ORD-1006,Hannah Brooks,vip,US,Workstation Laptop,2,1450.00
+ORD-1007,Luca Rossi,standard,EU,Mechanical Keypad,1,62.00
+ORD-1008,Priya Nair,silver,APAC,SSD 1TB NVMe,2,94.00
+ORD-1009,Omar Farooq,standard,PK,Webcam 1080p,5,55.00
+ORD-1010,Claire Dubois,gold,EU,Standing Desk Lamp,3,48.00
+ORD-1011,David Park,vip,US,Thunderbolt Cable Pack,6,22.50
+ORD-1012,Mei Wong,standard,APAC,Laptop Sleeve,2,19.99
+ORD-1013,Zara Malik,silver,PK,Graphics Tablet,1,210.00
+ORD-1014,Noah Miller,standard,US,Bulk Server Switches,8,650.00
+ORD-1015,Elena Novak,vip,EU,Studio Microphone,2,135.00
+ORD-1016,Arjun Mehta,gold,APAC,Portable Monitor,1,245.00
