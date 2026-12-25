@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# This application uses the Python 3.11 standard library only (http.server).
