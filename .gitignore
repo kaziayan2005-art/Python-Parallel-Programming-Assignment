@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Runtime / Generated artifacts
+chapter02_file_scanner/scan_report.json
+chapter04_order_processor/processed_orders_report.json
+chapter06_distributed_processor/task_results.json
