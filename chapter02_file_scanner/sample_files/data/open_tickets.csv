@@ -1,0 +1,5 @@
+ticket_id,severity,component,summary
+TCK-101,WARNING,search,Slow autocomplete query on mobile
+TCK-102,ERROR,checkout,Coupon code rejected for valid VIP user
+TCK-103,INFO,profile,Updated avatar size limits
+TCK-104,CRITICAL,billing,Duplicate invoice email sent twice

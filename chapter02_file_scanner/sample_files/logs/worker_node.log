@@ -1,0 +1,4 @@
+2026-12-20 10:12:00 INFO  [worker] Health check passed
+2026-12-20 10:15:42 WARNING [worker] Memory usage at 81% threshold
+2026-12-20 10:18:09 CRITICAL [worker] Queue backlog exceeded 10000 items
+2026-12-20 10:19:50 INFO  [worker] Auto-drain completed

@@ -1,0 +1,5 @@
+2026-12-20 09:00:10 INFO  [payments] Batch settlement started
+2026-12-20 09:01:28 ERROR [payments] Gateway timeout for order ORD-44102
+2026-12-20 09:01:30 WARNING [payments] Retry 1/3 scheduled for ORD-44102
+2026-12-20 09:02:04 INFO  [payments] Order ORD-44102 settled on retry
+2026-12-20 09:04:19 ERROR [payments] Currency mismatch detected for ORD-44118
