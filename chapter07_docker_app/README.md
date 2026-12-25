@@ -42,7 +42,15 @@ python chapter07_docker_app\test_app.py
 ```
 
 ## How to Build & Run with Docker
-> **Environment Note:** Docker Desktop is **not installed** on the machine where this assignment was tested, so `docker build` and `docker run` could not be executed locally. All HTTP endpoints were verified directly with `test_app.py`.
+> **Environment Note (Docker Verification Limitation):** Docker Desktop and WSL2 are **not installed** on the test machine, so `docker build`, `docker run`, container `HEALTHCHECK`, and Linux non-root (`appuser`) execution could **not** be executed locally. All HTTP endpoints were verified directly with `test_app.py`.
+>
+> Prerequisite check on the test machine (no software was installed):
+> - **OS:** Windows 11 Pro (build 26300, 64-bit) — compatible with Docker Desktop.
+> - **Virtualization:** Hypervisor active (`Virtualization-based security: Running`).
+> - **Disk:** `157.81 GB` free on `C:` — sufficient.
+> - **RAM:** `7.81 GB` total (`~0.65–0.85 GB` free under normal load) — Docker Desktop + WSL2 is tight on 8 GB RAM and would benefit from closing heavy apps and setting a `.wslconfig` memory limit (e.g., `memory=2GB`).
+> - **Missing prerequisites:** `wsl` reports *Windows Subsystem for Linux is not installed*, and neither `docker` nor `podman` is installed. Installing WSL2 and Docker Desktop requires Administrator privileges and a reboot.
+> - **Coexistence note:** VMware Workstation appears on `PATH`; enabling WSL2/Hyper-V alongside older VMware versions can affect VM performance.
 
 Once Docker Desktop is installed:
 ```powershell
