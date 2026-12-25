@@ -42,7 +42,7 @@ python chapter07_docker_app\test_app.py
 ```
 
 ## How to Build & Run with Docker
-> **Environment Note (Docker Verification Limitation):** Docker Desktop and WSL2 are **not installed** on the test machine, so `docker build`, `docker run`, container `HEALTHCHECK`, and Linux non-root (`appuser`) execution could **not** be executed locally. All HTTP endpoints were verified directly with `test_app.py`.
+> **Status — Docker runtime verification is pending.** Docker Desktop and WSL2 are **not installed** on the test machine, so `docker build`, `docker run`, container `HEALTHCHECK`, and Linux non-root (`appuser`) execution could **not** be executed locally. All HTTP endpoints were verified directly with `test_app.py`.
 >
 > Prerequisite check on the test machine (no software was installed):
 > - **OS:** Windows 11 Pro (build 26300, 64-bit) — compatible with Docker Desktop.

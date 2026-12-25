@@ -7,7 +7,13 @@ In the Packt repository (`Chapter04/`), all examples use **MPI (`mpi4py`)** for 
 - `gather.py` — root collects results back from every rank (`comm.gather`).
 - `pointToPointCommunication.py` — explicit `comm.send` / `comm.recv` between ranks.
 
-> **Why pure standard library instead of `mpi4py`?** Running `mpi4py` on Windows 11 requires installing Microsoft MPI (`MS-MPI`) and compiling/installing a third-party package. To keep this assignment lightweight, dependency-free, and runnable out of the box on Windows 11, [`comm.py`](comm.py) implements a clean `ProcessComm` class over `multiprocessing.Queue` mailboxes with the exact same `rank`, `size`, `bcast`, `scatter`, `gather`, `send`, and `recv` semantics.
+> **Important — MPI-Inspired, Not Native MPI:** `ProcessComm` in [`comm.py`](comm.py) is a **Python standard-library, MPI-inspired implementation** built on `multiprocessing.Queue` mailboxes — it is **not native MPI** (`mpi4py` / MS-MPI). Running native `mpi4py` on Windows 11 requires installing the Microsoft MPI runtime (`msmpisetup.exe`), SDK (`msmpisdk.msi`), updating `PATH`, and installing the third-party `mpi4py` package.
+>
+> **Scope & limitations vs. native MPI:**
+> - Runs on a **single machine** using spawned `multiprocessing.Process` ranks (not `mpiexec` across a cluster).
+> - Uses Python `pickle` over OS pipes rather than native `msmpi.dll` zero-copy typed buffers.
+> - Implements a core subset (`send`, `recv`, `bcast`, `scatter`, `gather`); does **not** include `Reduce`, `Alltoall`, `Barrier`, `Create_cart`, or non-blocking `isend`/`irecv`.
+> - Uses a linear dequeue/re-queue loop for `recv(source, tag)` rather than strict MPI message-envelope ordering.
 
 | `mpi4py` Method | `ProcessComm` Equivalent | Role in Order Processor |
 |---|---|---|

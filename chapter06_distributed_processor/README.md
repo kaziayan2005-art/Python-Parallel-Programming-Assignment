@@ -47,6 +47,10 @@ python chapter06_distributed_processor\coordinator.py --port 5000 --workers 127.
 python chapter06_distributed_processor\client.py --port 5000
 ```
 
+## Scope & Limitations
+- **Tested on `localhost` only:** All multi-worker TCP execution, round-robin dispatch, and failover tests were run across separate OS processes on `127.0.0.1` loopback — **not** across multiple physical machines on a LAN or WAN.
+- To run across separate machines, bind workers and coordinator to routable LAN IPs (`--host 0.0.0.0`) and allow the chosen TCP ports through each host's firewall (there is no TLS/authentication layer in this educational demo).
+
 ## Sample Output (Executed on Windows 11, Python 3.11.9)
 ```text
 Mini Distributed Task Processor (Chapter 6)
